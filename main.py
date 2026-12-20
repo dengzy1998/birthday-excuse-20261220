@@ -13,7 +13,9 @@ wakes up congratulating himself on them, one day late. Three stages
 escalate (remembered, polished, refused to send), the mechanism is
 self-consistent (a text can always be one word funnier, and midnight
 always feels too rude), and the punch — pride in the manners that
-caused the miss — is not guessable from the setup.
+caused the miss — is not guessable from the setup. The excuse stays
+human because everyone has polished a message past the moment it was
+for, and it stays original because the villain is good manners.
 """
 
 import os
